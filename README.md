@@ -1,38 +1,74 @@
-<p align="center"><a href="https://arpgeo.dev"><img src="assets/banner.svg" alt="ARP·GEO — Systems. Data. Geography."></a></p>
+<p align="center">
+  <a href="https://arpgeo.dev"><img src="./assets/banner.svg" width="100%" alt="ARP·GEO — Systems. Data. Geography."></a>
+</p>
+<p align="center">
+  <a href="https://arpgeo.dev"><img alt="Visit portfolio" src="https://img.shields.io/badge/PORTFOLIO-E7BD82?style=for-the-badge&logo=compass&logoColor=101A19"></a>
+  <a href="https://github.com/Ak4ni?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/REPOSITORIES-172C2A?style=for-the-badge&logo=github&logoColor=E7BD82"></a>
+</p>
 
-# ARP·GEO
+## From systems to spatial information
 
-IT professional with a background in EHR administration, developing practical GIS and spatial data skills through independent projects. My focus is Puerto Rico and the Caribbean.
+I'm building ARP·GEO as an independent technical portfolio at the intersection of IT infrastructure, geographic information systems and spatial analysis. My background in IT and EHR administration informs how I approach data quality, reliability and documentation.
 
-[Portfolio](https://arpgeo.dev) · [Selected work](https://arpgeo.dev/work.html) · [Observatory](https://arpgeo.dev/observatory.html)
+My long-term direction is geospatial technology, remote sensing and cultural heritage research, with an emphasis on Puerto Rico and the Caribbean.
 
-> **Evidence before claims.** Existing implementations are distinguished from research in development.
+> Evidence before claims. Build it, document it, validate it.
 
-## Selected work
+## 01 / Selected work
 
-| Project | Scope | Status |
-|---|---|---|
-| [Self-hosted infrastructure](https://arpgeo.dev/infrastructure.html) | Raspberry Pi, Docker, Nginx, Cloudflare Tunnel, Git deployment | Existing implementation; validation and documentation in progress |
-| [Caribbean Seismic Atlas](https://arpgeo.dev/seismic.html) | USGS GeoJSON, Natural Earth, NASA imagery, browser-based visualization | Experimental web GIS; methodology in development |
+| Project | Technical scope | Status |
+|:--|:--|:--|
+| **Self-hosted infrastructure** | Raspberry Pi · Docker · Nginx · Cloudflare Tunnel · Git-based deployment | Implemented; documentation and validation ongoing |
+| **Caribbean Seismic Atlas** | USGS earthquake data · Natural Earth · NASA imagery · web visualization | Experimental implementation; methodology and reproducibility in development |
 
-## Technical direction
+Explore the projects through the [ARP·GEO portfolio](https://arpgeo.dev). The seismic atlas is an experimental visualization, not a forecasting or emergency-response tool.
 
-![Linux](https://img.shields.io/badge/Linux-172C2A?style=flat-square&logo=linux&logoColor=E7BD82) ![Docker](https://img.shields.io/badge/Docker-172C2A?style=flat-square&logo=docker&logoColor=E7BD82) ![Git](https://img.shields.io/badge/Git-172C2A?style=flat-square&logo=git&logoColor=E7BD82) ![Nginx](https://img.shields.io/badge/Nginx-172C2A?style=flat-square&logo=nginx&logoColor=E7BD82)
+## 02 / Technical toolkit
 
-**Developing:** QGIS, ArcGIS Pro, SQL/PostGIS, Python, spatial analysis, remote sensing and LiDAR-derived elevation analysis. These are learning directions, not earned certifications.
+**Working foundation**
 
-## Research interests
+![Linux](https://img.shields.io/badge/Linux-172C2A?style=flat-square&logo=linux&logoColor=E7BD82)
+![Docker](https://img.shields.io/badge/Docker-172C2A?style=flat-square&logo=docker&logoColor=E7BD82)
+![Git](https://img.shields.io/badge/Git-172C2A?style=flat-square&logo=git&logoColor=E7BD82)
+![Nginx](https://img.shields.io/badge/Nginx-172C2A?style=flat-square&logo=nginx&logoColor=E7BD82)
 
-Healthcare accessibility using public datasets; reproducible spatial data infrastructure; Caribbean terrain and landscape change; historical geography and cultural heritage using non-sensitive information.
+**Learning and developing**
 
-## Documentation principles
+![QGIS](https://img.shields.io/badge/QGIS-F3EEE3?style=flat-square&logo=qgis&logoColor=172C2A)
+![ArcGIS](https://img.shields.io/badge/ArcGIS_Pro-F3EEE3?style=flat-square&logo=esri&logoColor=172C2A)
+![Python](https://img.shields.io/badge/Python-F3EEE3?style=flat-square&logo=python&logoColor=172C2A)
+![PostGIS](https://img.shields.io/badge/SQL_%2F_PostGIS-F3EEE3?style=flat-square&logo=postgresql&logoColor=172C2A)
 
-Each substantial project should document its question, data sources, methods, reproducibility, validation and limitations. No private patient data or sensitive archaeological locations belong in public repositories.
+Learning targets are not claims of professional proficiency or earned certifications.
 
-<details><summary>Outside the lab</summary>
+## 03 / Research direction
 
-Chess, photography, independent websites and Caribbean history.
+| Direction | Intended portfolio evidence |
+|:--|:--|
+| Healthcare accessibility | Public-data spatial accessibility analysis with explicit assumptions |
+| Spatial data infrastructure | Reproducible database and data ingestion workflow |
+| Terrain and remote sensing | Elevation, LiDAR and raster analysis with documented accuracy limits |
+| Cultural heritage | Historical geography and non-sensitive landscape mapping |
+
+These are planned investigations, not completed projects.
+
+## 04 / Research and engineering standards
+
+- Cite data sources, dates and licenses.
+- Make analysis reproducible through documented methods and code.
+- Describe coordinate systems, uncertainty, validation and limitations.
+- Use public or appropriately authorized data; exclude private patient records, credentials and sensitive archaeological locations.
+
+<details>
+<summary>Beyond the technical work</summary>
+
+Chess, photography, drone racing and Caribbean history.
 
 </details>
 
-<p align="center"><a href="https://arpgeo.dev"><img src="assets/mark.svg" alt="ARP·GEO mark" width="48"></a><br><sub>Independent portfolio · Puerto Rico / Caribbean</sub></p>
+---
+
+<p align="center">
+  <a href="https://arpgeo.dev"><img src="./assets/mark.svg" width="44" alt="ARP·GEO mark"></a>
+</p>
+<p align="center"><sub>ARP·GEO / Independent technical portfolio / Systems · Data · Geography</sub></p>
