@@ -20,7 +20,7 @@ DEST    Cloud engineer, geospatial specialization
 
 WP  LEG                               STATUS
 01  Linux administration (RHEL 10)    done
-02  Azure administration              >> in flight
+02  Azure administration              done
 03  QGIS and spatial analysis         >> in flight
 04  Python for geospatial data        >> in flight
 05  Infrastructure as code            .. next
