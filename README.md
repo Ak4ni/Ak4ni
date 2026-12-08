@@ -3,25 +3,36 @@
 </a>
 
 <p align="center">
-  <a href="https://arpgeo.dev"><img src="./assets/portfolio.svg" width="170" alt="Visit arpgeo.dev"></a>
-  <a href="https://github.com/Ak4ni?tab=repositories"><img src="./assets/repositories.svg" width="170" alt="Repositories"></a>
+  <a href="https://arpgeo.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-arpgeo.dev-e8a33d?style=flat-square&labelColor=111111"></a>
+  <a href="https://arpgeo.dev/journal.html"><img alt="Journal" src="https://img.shields.io/badge/journal-write%20ups-e8a33d?style=flat-square&labelColor=111111"></a>
+  <a href="https://cyberspace.online/linchomelu/"><img alt="Cyberspace" src="https://img.shields.io/badge/cyberspace-pages-e8a33d?style=flat-square&labelColor=111111"></a>
+  <a href="mailto:andres@arpgeo.dev"><img alt="Email" src="https://img.shields.io/badge/email-say%20hi-e8a33d?style=flat-square&labelColor=111111"></a>
 </p>
 
-Hi, I'm Andres. I work in IT in Puerto Rico and I'm moving toward cloud and GIS.
+I build where infrastructure meets maps: Linux systems, cloud environments, automation, and geospatial tools for the Caribbean. Everything I ship comes with the code, an architecture diagram, and an honest write-up of what broke.
 
-At work I keep a health record system running for a network of community health centers. At home I run a Raspberry Pi 5 that hosts my website and about 30 other services, and I'm learning to map the island with QGIS and Python. I write down what works, what doesn't yet, and what broke along the way.
+### Flight plan
 
-### Projects
+```text
+ROUTE   Linux  ->  Cloud  ->  Automation  ->  Geospatial
+ORIGIN  18.22N 066.59W  Puerto Rico
+DEST    Cloud engineer, geospatial specialization
 
-[![The server my website runs on. Running daily.](./assets/infrastructure.svg)](https://arpgeo.dev/infrastructure.html)
+WP  LEG                               STATUS
+01  Linux administration (RHEL 10)    done
+02  Azure administration              >> in flight
+03  QGIS and spatial analysis         >> in flight
+04  Python for geospatial data        >> in flight
+05  Infrastructure as code            .. next
+06  Cloud-hosted geospatial platform  .. planned
+```
 
-[![Earthquakes around Puerto Rico. Working; method still being documented.](./assets/seismic.svg)](https://arpgeo.dev/seismic.html)
+### Now
 
-### Right now
-
-- Studying QGIS and Python
-- Running a self-hosted Raspberry Pi 5: Docker, WireGuard, Pi-hole with Unbound, Prometheus and Grafana
-- Writing up what I learn in my [journal](https://arpgeo.dev/journal.html)
+- Running a self-hosted Raspberry Pi 5 stack: Docker, WireGuard, Pi-hole with Unbound, Prometheus and Grafana
+- Learning QGIS and Python, and mapping the island with them
+- Two projects are public so far: [the server this all runs on](https://arpgeo.dev/infrastructure.html) and [earthquakes around Puerto Rico](https://arpgeo.dev/seismic.html)
+- Everything else stays private until it works. It goes public here, with a write-up, when it does
 
 ### Toolbox
 
@@ -38,12 +49,19 @@ At work I keep a health record system running for a network of community health 
 **Learning**<br>
 <img alt="QGIS" src="https://img.shields.io/badge/QGIS-111111?style=flat-square&logo=qgis&logoColor=e8a33d">
 <img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=e8a33d">
+<img alt="Red Hat" src="https://img.shields.io/badge/RHEL-111111?style=flat-square&logo=redhat&logoColor=e8a33d">
+<img alt="Azure" src="https://img.shields.io/badge/Azure-111111?style=flat-square">
+
+**Next**<br>
+<img alt="Terraform" src="https://img.shields.io/badge/Terraform-111111?style=flat-square&logo=terraform&logoColor=e8a33d">
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-111111?style=flat-square&logo=githubactions&logoColor=e8a33d">
+<img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-111111?style=flat-square&logo=postgresql&logoColor=e8a33d">
 
 ### Off the clock
 
-- 🏁 FPV drones: learned in simulators, working toward racing in Puerto Rico
-- ♟️ Chess: rapid and daily as [Akanikun](https://www.chess.com/member/Akanikun) on Chess.com, puzzles on [Lichess](https://lichess.org/@/Akanikun)
-- 📷 Photography on a 2009 Olympus PEN with a manual 35mm lens
-- 🗺️ Maps, history and archaeology of the Caribbean
+- **FPV drones** — trained in simulators, working toward racing in Puerto Rico
+- **Chess** — rapid and daily as [Akanikun](https://www.chess.com/member/Akanikun) on Chess.com, puzzles on [Lichess](https://lichess.org/@/Akanikun)
+- **Photography** — a 2009 Olympus PEN with a manual 35mm lens
+- **Caribbean** — maps, history and archaeology
 
-<p align="center"><sub>My website is self-hosted on a Raspberry Pi 5 in Puerto Rico, served through a Cloudflare Tunnel.</sub></p>
+<p align="center"><sub>Portfolio self-hosted on a Raspberry Pi 5 in Puerto Rico, served through a Cloudflare Tunnel.</sub></p>
