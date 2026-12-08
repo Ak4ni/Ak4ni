@@ -1,77 +1,49 @@
-<p align="center">
-  <a href="https://arpgeo.dev"><img src="./assets/banner.svg" width="100%" alt="ARP·GEO — Systems / Data / Geography"></a>
-</p>
-<p align="center">
-  <a href="https://arpgeo.dev"><img src="./assets/portfolio.svg" width="150" alt="Visit portfolio"></a>
-  <a href="https://github.com/Ak4ni?tab=repositories"><img src="./assets/repositories.svg" width="150" alt="Browse repositories"></a>
-</p>
-
-## From systems to spatial information
-
-ARP·GEO is my independent technical portfolio exploring IT infrastructure, geographic information systems and spatial analysis. My IT and EHR administration background informs my approach to data quality, reliability and documentation.
-
-My long-term interests include geospatial technology, remote sensing and cultural heritage research.
-
-> **Evidence before claims.** Build it, document it, validate it.
-
-## 01 / Selected work
-
-[![Self-hosted infrastructure — implemented; documentation and validation ongoing](./assets/infrastructure.svg)](https://arpgeo.dev)
-
-Self-hosted infrastructure using Raspberry Pi, Docker, Nginx, Cloudflare Tunnel and Git-based deployment. Documentation and validation are ongoing.
-
-[![Caribbean Seismic Atlas — experimental implementation](./assets/seismic.svg)](https://arpgeo.dev)
-
-Browser-based earthquake visualization using USGS data, Natural Earth and NASA imagery. Methodology and reproducibility are in development. Not a forecasting or emergency-response tool.
-
-Both cards currently open the portfolio homepage.
-
-## 02 / Technical toolkit
-
-**Working foundation**
-
-![Linux](./assets/skill-linux.svg)
-![Docker](./assets/skill-docker.svg)
-![Git](./assets/skill-git.svg)
-![Nginx](./assets/skill-nginx.svg)
-
-**Learning and developing**
-
-![QGIS](./assets/skill-qgis.svg)
-![ArcGIS Pro](./assets/skill-arcgis.svg)
-![Python](./assets/skill-python.svg)
-![SQL / PostGIS](./assets/skill-postgis.svg)
-
-Learning targets are not claims of professional proficiency or earned certifications.
-
-## 03 / Research direction
-
-| Direction | Intended portfolio evidence |
-|:--|:--|
-| Healthcare accessibility | Public-data spatial accessibility analysis with explicit assumptions |
-| Spatial data infrastructure | Reproducible database and data ingestion workflow |
-| Terrain and remote sensing | Elevation, LiDAR and raster analysis with documented accuracy limits |
-| Cultural heritage | Historical geography and non-sensitive landscape mapping |
-
-These are planned investigations, not completed projects.
-
-## 04 / Research and engineering standards
-
-- Cite data sources, dates and licenses.
-- Make analysis reproducible through documented methods and code.
-- Describe coordinate systems, uncertainty, validation and limitations.
-- Use public or appropriately authorized data; exclude private patient records, credentials and sensitive archaeological locations.
-
-<details>
-<summary>Beyond the technical work</summary>
-
-Chess, photography, drone racing and Caribbean history.
-
-</details>
-
----
+<a href="https://arpgeo.dev">
+  <img src="./assets/banner.svg" alt="Andres Rivera. Cloud infrastructure, Linux systems and geospatial data. Puerto Rico." width="100%">
+</a>
 
 <p align="center">
-  <a href="https://arpgeo.dev"><img src="./assets/mark.svg" width="44" alt="ARP·GEO mark"></a>
+  <a href="https://arpgeo.dev"><img src="./assets/portfolio.svg" width="170" alt="Visit arpgeo.dev"></a>
+  <a href="https://github.com/Ak4ni?tab=repositories"><img src="./assets/repositories.svg" width="170" alt="Repositories"></a>
 </p>
-<p align="center"><sub>ARP·GEO / Independent technical portfolio / Systems · Data · Geography</sub></p>
+
+Hi, I'm Andres. I work in IT in Puerto Rico and I'm moving toward cloud and GIS.
+
+At work I keep a health record system running for a network of community health centers. At home I run a Raspberry Pi 5 that hosts my website and about 30 other services, and I'm learning to map the island with QGIS and Python. I write down what works, what doesn't yet, and what broke along the way.
+
+### Projects
+
+[![The server my website runs on. Running daily.](./assets/infrastructure.svg)](https://arpgeo.dev/infrastructure.html)
+
+[![Earthquakes around Puerto Rico. Working; method still being documented.](./assets/seismic.svg)](https://arpgeo.dev/seismic.html)
+
+### Right now
+
+- Studying QGIS and Python
+- Running a self-hosted Raspberry Pi 5: Docker, WireGuard, Pi-hole with Unbound, Prometheus and Grafana
+- Writing up what I learn in my [journal](https://arpgeo.dev/journal.html)
+
+### Toolbox
+
+**Every day**<br>
+<img alt="Linux" src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=e8a33d">
+<img alt="Arch Linux" src="https://img.shields.io/badge/Arch%20%2F%20CachyOS-111111?style=flat-square&logo=archlinux&logoColor=e8a33d">
+<img alt="Bash" src="https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=e8a33d">
+<img alt="Git" src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=e8a33d">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=e8a33d">
+<img alt="Nginx" src="https://img.shields.io/badge/Nginx-111111?style=flat-square&logo=nginx&logoColor=e8a33d">
+<img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry%20Pi-111111?style=flat-square&logo=raspberrypi&logoColor=e8a33d">
+<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-111111?style=flat-square&logo=cloudflare&logoColor=e8a33d">
+
+**Learning**<br>
+<img alt="QGIS" src="https://img.shields.io/badge/QGIS-111111?style=flat-square&logo=qgis&logoColor=e8a33d">
+<img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=e8a33d">
+
+### Off the clock
+
+- 🏁 FPV drones: learned in simulators, working toward racing in Puerto Rico
+- ♟️ Chess: rapid and daily as [Akanikun](https://www.chess.com/member/Akanikun) on Chess.com, puzzles on [Lichess](https://lichess.org/@/Akanikun)
+- 📷 Photography on a 2009 Olympus PEN with a manual 35mm lens
+- 🗺️ Maps, history and archaeology of the Caribbean
+
+<p align="center"><sub>My website is self-hosted on a Raspberry Pi 5 in Puerto Rico, served through a Cloudflare Tunnel.</sub></p>
